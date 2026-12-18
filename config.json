@@ -1,4 +1,4 @@
 {
-  "signed": "{\"api\":[{\"host\":\"api.orexgram.ee\",\"pins\":[\"22f1025aee0ad1ac54fac02988148d33ad877334cd5c43cb040822d38c6a5d78\"]},{\"host\":\"badges.mk69.dev\",\"pins\":[\"91efa9a1fc2d6776e51808a6bdf29ed1b4f257b40efac47d0cdb6dd65d061986\"]}],\"expires\":1811808000,\"version\":1}",
-  "signature": "8ZB9ZosQKykP7+cPin4pA3C71fUAss4gKQdYQ/R9xljp4YcjvnIDrKIQaJQgjv02foN20niiPjOxelXr26tCAw=="
+  "signed": "{\"api\":[{\"host\":\"api.orexgram.ee\",\"pins\":[\"22f1025aee0ad1ac54fac02988148d33ad877334cd5c43cb040822d38c6a5d78\"]},{\"host\":\"badges.mk69.dev\",\"pins\":[\"91efa9a1fc2d6776e51808a6bdf29ed1b4f257b40efac47d0cdb6dd65d061986\"]}],\"expires\":1811808000,\"version\":2}",
+  "signature": "Edredn53kFVmUYw7tCPuj0hoIZ7SxAjdSGiOl8XnuIDUCL62FBnAPwKG4QGCnzHavsctl7BPbAdoTPkPKMvSAA=="
 }
