@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "contributors": [
+    {
+      "username": "PESSDES",
+      "description": {
+        "en": "Beta testing since the very first builds, the idea of song lyrics and a lot of help along the way.",
+        "ru": "Бета-тест с самых первых сборок, идея с текстами песен и много помощи по дороге."
+      }
+    },
+    {
+      "username": "dev_angel_7553",
+      "description": {
+        "en": "Active beta testing of the client.",
+        "ru": "Активное участие в бета-тестировании клиента."
+      }
+    },
+    {
+      "username": "nvrstxp",
+      "description": {
+        "en": "Active beta testing of the client.",
+        "ru": "Активное участие в бета-тестировании клиента."
+      }
+    },
+    {
+      "username": "sterepando",
+      "description": {
+        "en": "The idea of avatar shapes and part of the work on them.",
+        "ru": "Идея форм аватарок и часть работы над ними."
+      }
+    },
+    {
+      "username": "the8055u",
+      "description": {
+        "en": "Design that makes the client look the way it does.",
+        "ru": "Дизайн, благодаря которому клиент так выглядит."
+      }
+    },
+    {
+      "username": "laystax",
+      "description": {
+        "en": "Help with the API and the server.",
+        "ru": "Помощь с API и сервером."
+      }
+    },
+    {
+      "username": "mkultra6969",
+      "description": {
+        "en": "Help with the domain and the API, plus a good few ideas.",
+        "ru": "Помощь с доменом и API, а ещё креативные идеи."
+      }
+    }
+  ],
+  "ideas": [
+    "esyle",
+    "Windukk",
+    "pixwet",
+    "alobxpl",
+    "Reembees",
+    "zwylair",
+    "balsammist",
+    "NeoKirilX",
+    "Catalyst_Kyokai",
+    "Lu4ikk1",
+    "S0cket_UWU",
+    "lochium",
+    "Stepancheks",
+    "TGmgmdch",
+    "legal26"
+  ],
+  "forum": "opexgramforum"
+}
